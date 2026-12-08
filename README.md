@@ -106,6 +106,7 @@ I would like contributors for this section.
 
 * [Gqrx](http://gqrx.dk/)
 * [sdrsharp on .NET](http://sdrsharp.com)
+* [SkyDial](https://skydialradio.com) - Listen to public KiwiSDRs in a browser
 
 ### Hardware
 * __Recommended starter hardware__ On the low end,
