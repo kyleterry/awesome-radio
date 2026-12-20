@@ -24,6 +24,10 @@ learning the ins and outs of radio, as well as hearing stories, new and old.
 * [N0NBH's Solar-Terrestrial Data](http://www.hamqsl.com/solar2.html) - Current
 solar-terrestrial data, with explanation of their influence on HF propagation
 and propagation forecast.
+* [SolarPulse HF Propagation & Space Weather](https://www.latlng.work/dash/hf-solar/) - Live
+HF propagation dashboard combining NOAA SWPC R/S/G scales, GOES-18 SUVI 195Å &
+X-Ray flux, OVATION aurora heatmap, GIRO/KC2G ionosonde MUF(3000) map, and a
+great-circle DX path & band estimator.
 
 ## CB
 
